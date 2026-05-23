@@ -1,0 +1,45 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logo-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#2563eb" />
+      <stop offset="100%" stopColor="#7c3aed" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  {/* Outer Dashed Ring */}
+  <path 
+    d="M50 2C76.5 2 98 23.5 98 50C98 76.5 76.5 98 50 98C23.5 98 2 76.5 2 50C2 23.5 23.5 2 50 2Z" 
+    stroke="url(#logo-gradient)" 
+    strokeWidth="4" 
+    strokeDasharray="10 5"
+    opacity="0.6"
+  />
+
+  {/* Stylized 'R' */}
+  <path 
+    d="M30 75V25H55C65 25 72 32 72 42C72 52 65 59 55 59H45" 
+    stroke="url(#logo-gradient)" 
+    strokeWidth="10" 
+    strokeLinecap="round" 
+    strokeLinejoin="round"
+  />
+  
+  {/* Lightning Bolt */}
+  <path 
+    d="M50 50L40 70H60L50 90" 
+    fill="#fbbf24" 
+    stroke="#fbbf24"
+    strokeWidth="2"
+    strokeLinejoin="round"
+  />
+  
+  {/* Success Dot */}
+  <circle cx="82" cy="18" r="6" fill="#10b981" />
+</svg>
